@@ -1,1 +1,3 @@
 # Shopping_Cart_Website
+Developed a Shopping Cart Web Application that allows users to browse products, add items to the cart, manage quantities, and place orders efficiently. The application provides a smooth online shopping experience by integrating product management, user authentication, and order processing.
+Key features include product listing, cart management, user registration and login, order placement, and database integration for persistent storage. The project demonstrates strong understanding of Java backend development, RESTful services, database management, and MVC architecture. 
